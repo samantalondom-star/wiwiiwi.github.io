@@ -1,0 +1,95 @@
+h1{
+    color: #FF00FF;
+    text-align: center;
+    font-size: 67px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+h2{
+    font-size: 45px;
+    color: #EE82EE;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+h3{
+    font-size: 45px;
+    color: #EE82EE;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);  
+}
+h4{
+    font-size: 45px;
+    color: #EE82EE;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+h5{
+    font-size: 45px;
+    color: #EE82EE;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+p{
+    font-size: 30px;
+    text-align: center;
+    color: #412c41;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+.centrado {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #412c41;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+}
+.centrado:hover {
+  transform: scale(2.3);
+}
+.centrado2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #412c41;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+}
+.centrado2:hover {
+  transform: scale(1.7);
+}
+.izquierda{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.izquierda2{
+  display: flex;
+  align-items: center;
+  flex-direction: row-reverse;
+  justify-content: center;
+  gap: 20px;
+}
+.hover-texto {
+  position: relative;
+  display: inline-block;
+  font-size: 24px;
+  cursor: pointer;
+}
+.hover-texto::after {
+  content: "💜";               
+  top: -30px;                   
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%) scale(0);  
+  font-size: 40px;
+  opacity: 0;
+  transition: all 0.3s ease;   
+}
+
+.hover-texto:hover::after {
+  transform: translateX(-50%) scale(1.2); 
+  opacity: 1;
+}
+body{
+    background: linear-gradient( #e5daf0, #c18fe4);
+}
